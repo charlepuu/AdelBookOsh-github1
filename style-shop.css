@@ -1,0 +1,167 @@
+/* === НАВИГАЦИОННОЕ МЕНЮ === */
+.navbar {
+  background-color: #f1d3c2; /* цвет фона верхнего меню */
+  padding: 14px 0; /* внутренние отступы сверху и снизу */
+  position: fixed; /* фиксируем меню сверху при прокрутке */
+  top: 0; /* прижимаем к верху окна */
+  width: 100%; /* растягиваем меню на всю ширину */
+  z-index: 10; /* поверх всего остального контента */
+}
+
+.nav-list {
+  display: flex; /* расположение ссылок по горизонтали */
+  justify-content: center; /* центрируем меню по горизонтали */
+  gap: 40px; /* расстояние между ссылками */
+  list-style: none; /* убираем стандартные маркеры списка */
+  padding: 0; /* убираем внутренние отступы списка */
+  margin: 0; /* убираем внешние отступы списка */
+}
+
+.nav-link {
+  text-decoration: none; /* убираем подчеркивание ссылок */
+  color: #000; /* цвет текста ссылок */
+  font-size: 18px; /* размер шрифта ссылок */
+  font-weight: 600; /* полужирный текст */
+  transition: color 0.3s; /* плавное изменение цвета при наведении */
+}
+
+.nav-link:hover {
+  color: #f7c58c; /* цвет ссылки при наведении */
+}
+
+
+
+/* === ОБЩИЕ НАСТРОЙКИ === */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3dfd2; /* пастельный персиковый */
+}
+
+/* === СЕКЦИЯ МАГАЗИНА === */
+.shop-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.shop-section h1 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+/* === СЕТКА КНИГ === */
+.books-grid {
+    display: grid;                     /* используем grid для карточек */
+    grid-template-columns: repeat(3, 1fr); /* 3 колонки */
+    gap: 40px;                         /* расстояние между карточками */
+    max-width: 1100px;                  /* максимальная ширина блока */
+    margin: 0 auto;                     /* центрирование сетки */
+}
+
+/* === КАРТОЧКА КНИГИ === */
+.book-card {
+    background: #cfcfcc;                   /* белый фон */
+    padding: 20px;                      /* внутренние отступы */
+    border-radius: 10px;                /* скругление углов */
+    text-align: center;                 /* выравнивание текста по центру */
+    position: relative;                 /* для бейджей типа .new */
+}
+
+/* === ОБЛОЖКА === */
+.book-card img {
+    width: 160px;                        /* ширина как в Tilda */
+    margin-bottom: 20px;                 /* расстояние между фото и текстом */
+}
+
+/* === НАЗВАНИЕ КНИГИ === */
+.book-card h3 {
+    font-size: 18px;                     /* размер шрифта */
+    margin: 10px 0;                      /* отступы */
+}
+
+/* === ЦЕНА КНИГИ === */
+.price {
+    color: #2b50ff;                      /* синий цвет */
+    font-weight: bold;                    /* жирный текст */
+    margin-bottom: 10px;                  /* отступ до кнопки */
+}
+
+/* === КНОПКА "В КОРЗИНУ" (уменьшенный размер) === */
+.cart-btn {
+    display: inline-block;               /* чтобы можно было задавать размер */
+    width: auto;                         /* под размер текста, не на всю ширину */
+    padding: 4px 10px;                   /* меньше отступов сверху/снизу и по бокам */
+    margin-top: 6px;                     /* отступ сверху */
+    border-radius: 6px;                  /* скругление углов */
+    text-decoration: none;               /* убираем подчеркивание */
+    text-align: center;                  /* текст по центру */
+    background: #40834f;                 /* зелёный цвет WhatsApp */
+    color: #fff;                         /* белый текст */
+    font-weight: 600;                     /* полужирный текст */
+    font-size: 12px;                      /* немного меньше текста */
+    cursor: pointer;                      /* курсор указатель */
+}
+
+
+
+
+/* Аннотация */
+.description {
+    display: none; /* скрыта */
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+
+/* ================== ЛИНИЯ-РАЗДЕЛИТЕЛЬ ================== */
+.section-line {
+  width: 70%; /* длина линии */
+  height: 2px; /* толщина */
+  background-color: #e4b7a0; /* мягкий персиковый */
+  margin: 40px auto; /* отступы и центр */
+}
+
+/* === КАК ЗАКАЗАТЬ === */
+.how-order {
+    text-align: center;
+    padding-bottom: 80px;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 40px;
+}
+
+.step span {
+    display: inline-block;
+    background: #000;
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    line-height: 40px;
+    margin-bottom: 10px;
+}
+
+
+/* === 4. ПОДВАЛ === */
+.footer {
+  background: #000; /* тёмный фон подвала */
+  color: #fff; /* цвет текста */
+  padding: 20px 36px; /* внутренние отступы */
+  display: flex; /* горизонтальное расположение блоков */
+  justify-content: space-between; /* распределяем блоки по краям */
+  align-items: center; /* вертикальное выравнивание */
+  border-top: 3px solid rgba(79, 195, 123, 0.12); /* декоративная линия сверху */
+}
+
+.footer a {
+  color: #fff4a3; /* цвет ссылок */
+  text-decoration: none; /* убираем подчеркивание */
+}
+
+.footer a:hover {
+  text-decoration: underline; /* подчеркивание при наведении */
+}

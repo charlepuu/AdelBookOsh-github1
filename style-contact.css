@@ -1,0 +1,167 @@
+/* ================== ОБЩИЙ ФОН СТРАНИЦЫ ================== */
+.contact-section {
+  background-color: #f3dfd2; /* пастельный персиковый фон */
+  padding: 60px 20px; /* отступы сверху/снизу и по бокам */
+  text-align: center; /* выравнивание по центру */
+  font-family: "Arial", sans-serif; /* шрифт для всего сайта */
+}
+
+/* === НАВИГАЦИОННОЕ МЕНЮ === */
+.navbar {
+  background-color: #f1d3c2; /* цвет фона верхнего меню */
+  padding: 14px 0; /* внутренние отступы сверху и снизу */
+  position: fixed; /* фиксируем меню сверху при прокрутке */
+  top: 0; /* прижимаем к верху окна */
+  width: 100%; /* растягиваем меню на всю ширину */
+  z-index: 10; /* поверх всего остального контента */
+}
+
+.nav-list {
+  display: flex; /* расположение ссылок по горизонтали */
+  justify-content: center; /* центрируем меню по горизонтали */
+  gap: 40px; /* расстояние между ссылками */
+  list-style: none; /* убираем стандартные маркеры списка */
+  padding: 0; /* убираем внутренние отступы списка */
+  margin: 0; /* убираем внешние отступы списка */
+}
+
+.nav-link {
+  text-decoration: none; /* убираем подчеркивание ссылок */
+  color: #000; /* цвет текста ссылок */
+  font-size: 18px; /* размер шрифта ссылок */
+  font-weight: 600; /* полужирный текст */
+  transition: color 0.3s; /* плавное изменение цвета при наведении */
+}
+
+.nav-link:hover {
+  color: #f7c58c; /* цвет ссылки при наведении */
+}
+
+/* Заголовок страницы */
+.contact-section h1 {
+  font-size: 34px; /* размер текста */
+  color: #000; /* чёрный цвет */
+  margin-bottom: 10px; /* отступ снизу */
+}
+
+/* Текст под заголовком */
+.contact-text {
+  font-size: 18px; /* размер */
+  color: #333; /* тёмно-серый */
+  margin-bottom: 30px; /* отступ */
+}
+
+/* Контактная информация */
+.contact-info p {
+  font-size: 17px; /* размер текста */
+  margin: 6px 0; /* расстояние между строками */
+}
+
+/* ================== ЛИНИЯ-РАЗДЕЛИТЕЛЬ ================== */
+.section-line {
+  width: 70%; /* длина линии */
+  height: 2px; /* толщина */
+  background-color: #e4b7a0; /* мягкий персиковый */
+  margin: 40px auto; /* отступы и центр */
+}
+
+/* ================== ФОРМА ================== */
+.contact-form {
+  background-color: #ffffff; /* белый фон */
+  width: 360px; /* ширина формы */
+  margin: 0 auto; /* центрирование */
+  padding: 25px; /* внутренние отступы */
+  border-radius: 10px; /* скругление углов */
+  box-shadow: 0 0 12px rgba(0,0,0,0.1); /* тень */
+}
+
+/* Заголовок формы */
+.contact-form h2 {
+  margin-bottom: 20px; /* отступ снизу */
+  color: #000; /* цвет текста */
+}
+
+/* Поля ввода и текст */
+.contact-form input,
+.contact-form textarea {
+  width: 100%; /* растягиваем на ширину формы */
+  padding: 12px; /* внутренний отступ */
+  margin-bottom: 12px; /* расстояние между полями */
+  border-radius: 6px; /* скругление */
+  border: 1px solid #ddd; /* рамка */
+  font-size: 16px; /* размер текста */
+}
+
+/* Текстовое поле */
+.contact-form textarea {
+  height: 100px; /* высота */
+  resize: none; /* запрещаем растягивание */
+}
+
+/* Кнопка отправки */
+.contact-form button {
+  width: 100%; /* на всю ширину */
+  padding: 12px; /* внутренний отступ */
+  background-color: #f1d3c2; /* основной цвет сайта */
+  border: none; /* без рамки */
+  border-radius: 6px; /* скругление */
+  font-size: 16px; /* размер текста */
+  font-weight: 600; /* полужирный */
+  cursor: pointer; /* курсор-рука */
+  transition: 0.3s; /* плавность */
+}
+
+/* Эффект наведения */
+.contact-form button:hover {
+  background-color: #f7c58c; /* более яркий оттенок */
+}
+
+/* ================== СООБЩЕНИЕ ОБ УСПЕХЕ ================== */
+#successMessage {
+  margin-top: 12px; /* отступ сверху */
+  font-weight: bold; /* жирный текст */
+  color: green; /* зелёный цвет */
+}
+
+
+
+/* === 4. ПОДВАЛ === */
+.footer {
+  background: #000; /* тёмный фон подвала */
+  color: #fff; /* цвет текста */
+  padding: 20px 36px; /* внутренние отступы */
+  display: flex; /* горизонтальное расположение блоков */
+  justify-content: space-between; /* распределяем блоки по краям */
+  align-items: center; /* вертикальное выравнивание */
+  border-top: 3px solid rgba(79, 195, 123, 0.12); /* декоративная линия сверху */
+}
+
+.footer a {
+  color: #fff4a3; /* цвет ссылок */
+  text-decoration: none; /* убираем подчеркивание */
+}
+
+.footer a:hover {
+  text-decoration: underline; /* подчеркивание при наведении */
+}
+
+
+/* === 5. АДАПТИВНОСТЬ === */
+@media (max-width: 900px) {
+  .hero-section h1 { font-size: 32px; } /* уменьшаем заголовок на планшетах */
+  .hero-section p { font-size: 20px; } /* уменьшаем подзаголовок */
+
+  .nav-list { gap: 20px; } /* уменьшаем расстояние между ссылками */
+
+  .footer {
+    flex-direction: column; /* блоки подвала вертикально */
+    text-align: center; /* выравнивание текста по центру */
+    gap: 10px; /* расстояние между блоками */
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-section h1 { font-size: 26px; } /* мобильный заголовок */
+  .hero-section p { font-size: 18px; } /* мобильный подзаголовок */
+  .nav-link { font-size: 16px; } /* уменьшаем ссылки в меню */
+}
